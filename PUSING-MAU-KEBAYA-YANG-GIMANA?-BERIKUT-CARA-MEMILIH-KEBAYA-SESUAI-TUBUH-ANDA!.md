@@ -1,0 +1,25 @@
+<p class="size-big-wrapper"><img class="alignnone size-full wp-image-28 size-big" src="https://everything732.files.wordpress.com/2017/05/1200px-kebaya_1.jpg?w=1000" alt="Cara Memilih Kebaya 98" data-attachment-id="28" data-permalink="https://everything732.wordpress.com/2017/05/23/cara-memilih-kebaya/1200px-kebaya_1/" data-orig-file="https://everything732.files.wordpress.com/2017/05/1200px-kebaya_1.jpg?w=1000" data-orig-size="1200,800" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="1200px-Kebaya_1" data-image-description="" data-medium-file="https://everything732.files.wordpress.com/2017/05/1200px-kebaya_1.jpg?w=1000?w=300" data-large-file="https://everything732.files.wordpress.com/2017/05/1200px-kebaya_1.jpg?w=1000?w=1000" /></p>
+<p><a href="https://en.wikipedia.org/wiki/Kebaya">Kebaya</a> adalah pakaian tradisional wanita Indonesia yang terbuat dari bahan tipis, dikenakan bersama sarung atau batik. Dulunya kebaya merupakan pakaian adat orang Jawa, tetapi sekarang busana ini biasa dipakai saat akan menghadiri acara-acara tertentu oleh berbagai kalangan, bahkan oleh pramugari. Acara tersebut bisa berupa modelling, wisuda, pernikahan, kondangan, dll. Model kebaya juga bermacam-macam dan akan terus berkembang mengikuti dunia modern.</p>
+<h2>CARA MEMILIH KEBAYA SESUAI BENTUK TUBUH</h2>
+<p>Terkadang banyak wanita tidak tahu cara memilih kebaya. Cara masing-masing orang tidak sama karena porsi tubuh mereka tidak sama. Dan juga karena mahal, <a href="https://everything732.wordpress.com/2017/05/23/cara-memilih-kebaya/">cara memilih kebaya</a> pun harus hati-hati, memperhatikan bentuk tubuh dan warna kulit. Berikut adalah cara memilih kebaya sesuai dengan bentuk tubuh anda :</p>
+<ol>
+<li>Untuk tubuh berisi<br />Cara memilih kebaya bagi yang tubuh berisi adalah dengan mencari model V-neck. Untuk motifnya, jangan memilih bermotif banyak dan manik-manik. Model seperti model klasik kartini juga cocok buat wanita tubuh berisi. Bagi cewek mungil berisi, cara memilih kebayanya bagian pundaknya terbuka agar terlihat lebih tinggi. Jangan memilih bagian leher penuh detail agar terlihat lebih elegan.</li>
+<li>Untuk berbahu lebar<br />Bagi yang berbahu lebar, cara memilih kebaya sama seperti tubuh berisi, atau menutupi ujung bahu. Jangan memilih model berkerah rendah atau banyak corak di bagian tangan, karena akan membuat bahu anda terlihat lebih lebar.</li>
+<li>Untuk berpayudara besar<br />Kebanyakan kebaya memiliki bagian leher terbuka sampai pundak, tetapi ini tidak bagus bagi wanita berpayudara besar. Carilah kebaya tidak ketat yang mengandung banyak motif.</li>
+<li>Untuk bertubuh kurus<br />Model yang cocok bagi wanita bertubuh kurus adalah model kerah shanghai seperti chinese dress agar bagian leher tertutup sempurna. Jangan memilih kebaya berdada terbuka agar terlihat lebih kurus. Bagi cewek mungil bertubuh kurus, pilih kebaya pas di badan, tidak ketat dan juga kedodoran. Model kebaya shabrina atau adat sunda juga cocok. Kerah terbuka akan membuat anda terlihat tidak terlalu kecil.</li>
+<li>Untuk bertubuh tinggi nan kurus<br />Cara memilih kebaya untuk wanita langsing kurus bisa berupa memilih model &ldquo;chinese dress&rdquo; berkerah tinggi atau model kartini. Cari model berlengan lebar agar tidak terlihat terlalu kurus dan agak longgar biar kelihatan berisi</li>
+<li>Untuk wanita hamil<br />Caranya dengan memilih model kebaya seperti model baby doll atau V-neck jika tidak berhijab agar terlihat sederhana. Jangan memilih kebaya berlengan panjang karena akan membuat anda tidak nyaman.</li>
+</ol>
+<h3>Cara memilih kebaya berdasarkan warna kulit anda adalah sebagai berikut.</h3>
+<ol>
+<li>Berkulit gelap<br />Pilih kebaya berwarna kontras dari kulit seperti putih, abu-abu, atau pink. Hindari warna gelap misalnya coklat gelap, hitam, hijau gelap</li>
+<li>Warna kulit kecoklatan<br />Bagi wanita berkulit kecoklatan, warna apapun cocok dengan anda sehingga bisa bebas memilih apapun, tapi hindari olive, merah, coklat gelap karena membuat anda cederung hitam.</li>
+<li>Berkulit putih<br />Cara memilihnya bagi wanita berkulit putih adalah yang berwarna lembut. Kulitmu akan terlihat lebih lembut, cerah, dan bersih. Hindari warna gelap dan agak &ldquo;kotor&rdquo; seperti ungu, jingga, merah, kuning.</li>
+</ol>
+<p>Cara memilih warna kebaya tidak boleh sembarang, akibatnya bisa fatal :</p>
+<ol>
+<li>Kulit terlihat kusam dan kotor</li>
+<li>Bentuk pipi kelihatan lebih besar</li>
+<li>Warna gigi kekuningan</li>
+</ol>
+<p>Itulah cara memilih kebaya sesuai porsi tubuh dan warna kulit anda. Semoga artikel ini membantu anda dalam memilih kebaya untuk acara-acara.</p>
