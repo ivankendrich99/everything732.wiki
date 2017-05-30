@@ -18,4 +18,4 @@
 <p>Mulailah menanam potongan batang singkong tadi sedalam 1/3 dari tubuh stek. Jarak tanam berkisar 20 x 30 cm. Setiap 7 &ndash; 10 hari periksa kesehatan tanaman singkong. Apabila ada yang mati, sulami dengan menggantinya dengan stek lain. Lakukan pembersihan gulma dengan cara menyemprot herbisida berdosis rendah, tidak mengenai batang singkong maupun daun singkong tersebut.</p>
 <h3>3. Pemanenan</h3>
 <p>Setelah usia 6 &ndash; 8 bulan atau 9 &ndash; 12 tergantung jenis singkong, cabut saja langsung dari tanah, atau jika ada yang patah gunakan cangkul.</p>
-<p>Itulah cara menanam ubi jalar &amp; singkong dengan baik dan benar, semoga cara diatas dapat membantu anda membuka bisnis singkong atau ubi jalar sendiri, bisa juga dimakan sendiri.</p>
+<p>Itulah <a href="https://github.com/ivankendrich99/everything732/wiki/SUKA-DAN-PENGEN-UBI-MELIMPAH%3F-BERIKUT-CARA-MENANAM-UBI-YANG-BENAR!">cara menanam ubi jalar &amp; singkong</a>&nbsp;dengan baik dan benar, semoga cara diatas dapat membantu anda membuka bisnis singkong atau ubi jalar sendiri, bisa juga dimakan sendiri.</p>
